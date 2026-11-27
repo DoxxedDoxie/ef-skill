@@ -4,6 +4,15 @@ An ADHD executive function support system built as a Claude skill. It turns Clau
 
 You tell it about your life, it builds you a personalized system, and then it runs that system with you — planning your day the night before, running morning kickstarts, handling task transitions, adapting to your energy level, and getting better over time through a self-modification loop.
 
+## Status: November 2026
+
+I still use this every day, but it has grown since March. The starter skill here still works if you want a single-assistant setup in Claude. What I run now:
+
+- **Separate skills per moment.** Morning kickoff, mid-day "I'm stuck", evening wrap-up, quick capture and a Sunday zoom-out, instead of one big file.
+- **Two assistants, one source of truth.** I can check in with Claude or with my own agent (Hermes). Both read Apple Reminders live, only the one I'm talking to writes, and every check-in leaves a dated note so neither redoes the other's work.
+- **Boring automation does the boring parts.** Overnight jobs promote tomorrow's tasks and send a read-only morning brief. No AI needed for those.
+- **Things I cut.** "Focus" stars and nudge reminders. They added noise.
+
 ## Why this exists
 
 Every feature in this system exists because something broke without it. The "one next action" principle exists because I kept stalling at decision points between tasks. The "lower the bar" principle exists because I kept not starting things that felt too big. The inbox zero rule exists because items I didn't triage once never got triaged at all.
